@@ -1,0 +1,12 @@
+@import "./styles/variables.css";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #212121;
+  color: #ececec;
+}
