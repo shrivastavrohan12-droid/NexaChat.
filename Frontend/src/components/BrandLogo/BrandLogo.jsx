@@ -1,4 +1,4 @@
-export const BrandLogo = ({ size = 32, className = "" }) => (
+export const BrandLogo = ({ size = 32, className = "", flat = false }) => (
   <svg
     width={size}
     height={size}
@@ -8,13 +8,20 @@ export const BrandLogo = ({ size = 32, className = "" }) => (
     className={className}
     aria-hidden="true"
   >
-    <defs>
-      <linearGradient id="nexaBrandGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#10a37f" />
-        <stop offset="100%" stopColor="#0ea5e9" />
-      </linearGradient>
-    </defs>
-    <rect width="64" height="64" rx="18" fill="url(#nexaBrandGrad)" />
+    {!flat && (
+      <defs>
+        <linearGradient id="nexaBrandGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#10a37f" />
+          <stop offset="100%" stopColor="#0ea5e9" />
+        </linearGradient>
+      </defs>
+    )}
+    <rect
+      width="64"
+      height="64"
+      rx="16"
+      fill={flat ? "#10a37f" : "url(#nexaBrandGrad)"}
+    />
     <path
       d="M20 42V22l12 14V22"
       stroke="#ffffff"

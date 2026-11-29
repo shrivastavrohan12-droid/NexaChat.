@@ -10,20 +10,10 @@
   --text-secondary: #b4b4b4;
   --text-muted: #8e8e8e;
 
-  /* Brand palette derived from logo gradient */
-  --brand-1: #10a37f; /* teal */
-  --brand-2: #0ea5e9; /* blue */
-  --surface: var(--bg-surface);
-  --border: rgba(255, 255, 255, 0.1);
-  --text: var(--text-primary);
-  --muted: var(--text-muted);
-
-  /* Interaction colors based on brand */
-  --accent-color: var(--brand-1);
-  --accent-hover: #0e8b70; /* darker teal */
-
+  --accent-color: #10a37f;
+  --accent-hover: #1a7f64;
   --danger-color: #ef4444;
-
+  --border-color: rgba(255, 255, 255, 0.1);
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
 
